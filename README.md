@@ -37,9 +37,9 @@ open_to:    [remote, hybrid]
 I build **backend systems** that keep working under load, and I like going down the stack to see why they work: queues and data pipelines at work, **Rust and C++** in open source, and a bare-metal kernel of my own.
 
 <p align="center">
-  <img src=" https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExcTlpZ2NiMjJ6cWNueDB2bHNhNWQzMGMyZjI0ZDFuMTQxN3pnaGZtayZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/zOvBKUUEERdNm/giphy.gif" width="320" alt="Programmer typing intensely at a computer"/>
+  <img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExMTUxYWx5ZHdhbTB2cHF2NXdhdWdiMWgxcGVzbHk4c2pkYW9jbGlkMSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/VbAFrrDVGAvZu/giphy.gif" width="320" alt="Programmer typing intensely at a computer"/>
   <br/>
-  <sub>me after finding a race condition that only happens once every 3,000 requests</sub>
+  <sub>I Really Love What I Do</sub>
 </p>
 
 

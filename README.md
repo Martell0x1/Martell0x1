@@ -181,8 +181,8 @@ flowchart LR
 
 | Layer | Tools |
 |:--|:--|
-| **Languages** | <img src="https://skillicons.dev/icons?i=rust,cpp,php,js,ts,cs,python,java,html,css,r,dart&theme=dark" height="40" alt="Rust, C++, PHP, JavaScript, TypeScript, C#, Python, Java, HTML, CSS, R, Dart"/> |
-| **Backend & frontend** | <img src="https://skillicons.dev/icons?i=laravel,nestjs,express,nodejs,dotnet,angular&theme=dark" height="40" alt="Laravel, NestJS, Express, Node.js, .NET, Angular"/> |
+| **Languages** | <img src="https://skillicons.dev/icons?i=rust,cpp,php,js,ts,cs,python,java,html,css,r,dart&theme=dark" height="40" alt="Rust, C++, PHP, JavaScript, TypeScript, C#, HTML, CSS"/> |
+| **Backend & frontend** | <img src="https://skillicons.dev/icons?i=laravel,nestjs,express,nodejs,dotnet,angular&theme=dark" height="40" alt="Laravel, Node.js, .NET"/> |
 | **Data & messaging** | <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,kafka,rabbitmq&theme=dark" height="40" alt="PostgreSQL, MySQL, MongoDB, Redis, Kafka, RabbitMQ"/> <br/> `ClickHouse` `SQL Server` |
 | **Cloud & tooling** | <img src="https://skillicons.dev/icons?i=aws,azure,docker,linux,debian,git,neovim,postman,npm&theme=dark" height="40" alt="AWS, Azure, Docker, Linux, Debian, Git, Neovim, Postman, npm"/> |
 | **Concepts** | `OOP` `MVC` `Microservices` `REST APIs` `Auth` `OWASP Top 10` |
